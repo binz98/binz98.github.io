@@ -46,6 +46,7 @@ Interested in research collaboration? Feel free to get in touch.
 </div>
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 Four papers (**QLLM**, **BiFE**, **CAPO**, **TSR**) have been accepted to **AAAI 2027**!
 - *2026.10*: &nbsp; Honored to serve as an **Area Chair** for **for ACL ARR 2026 October**!
 - *2026.09*: &nbsp;🎉🎉 **TrustFlow** has been accepted to **NeurIPS 2026**!
 - *2026.09*: &nbsp; Honored to serve as an **Area Chair** for **ICLR 2027**!
@@ -93,9 +94,9 @@ Interested in research collaboration? Feel free to get in touch.
 # 📝 Publications 
 
 <div class="pub-stats">
-<div class="pub-stats__item"><span class="pub-stats__num" data-stat="total">40</span><span class="pub-stats__label">Publications</span><span class="pub-stats__meter"><span data-stat-bar="total" style="width: 100%"></span></span></div>
-<div class="pub-stats__item"><span class="pub-stats__num" data-stat="lead">15</span><span class="pub-stats__label">First · Co-first · Corresponding</span><span class="pub-stats__meter"><span data-stat-bar="lead" style="width: 38%"></span></span></div>
-<div class="pub-stats__item"><span class="pub-stats__num" data-stat="second">14</span><span class="pub-stats__label">Second author</span><span class="pub-stats__meter"><span data-stat-bar="second" style="width: 35%"></span></span></div>
+<div class="pub-stats__item"><span class="pub-stats__num" data-stat="total">44</span><span class="pub-stats__label">Publications</span><span class="pub-stats__meter"><span data-stat-bar="total" style="width: 100%"></span></span></div>
+<div class="pub-stats__item"><span class="pub-stats__num" data-stat="lead">16</span><span class="pub-stats__label">First · Co-first · Corresponding</span><span class="pub-stats__meter"><span data-stat-bar="lead" style="width: 36%"></span></span></div>
+<div class="pub-stats__item"><span class="pub-stats__num" data-stat="second">16</span><span class="pub-stats__label">Second author</span><span class="pub-stats__meter"><span data-stat-bar="second" style="width: 36%"></span></span></div>
 </div>
 
 <p class="pub-legend"><span><sup class="author-mark">*</sup>Equal contribution</span><span><sup class="author-mark">✉</sup>Corresponding author</span></p>
@@ -116,6 +117,62 @@ Jingqing Ruan<sup class="author-mark" title="Equal contribution">*<span class="s
 <span class="pub-venue">NeurIPS 2023 Workshop</span> [**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=6Cqm0pYAAAAJ&citation_for_view=6Cqm0pYAAAAJ:qxL8FJ1GzNcC)
 
 We propose a structured framework tailored for LLM-based AI Agents and discuss the crucial capabilities necessary for tackling intricate problems.
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><img src='images/QLLM.jpg' alt='AAAI 2027 figure'></div>
+<div class='paper-box-text' markdown="1">
+
+QLLM: Do We Really Need a Mixing Network for Credit Assignment in Multi-Agent Reinforcement Learning?
+
+Yuanjun Li, Zhouyang Jiang, <strong><u>Bin Zhang</u></strong>, Mingchao Zhang, Junhao Zhao, Zhiwei Xu
+
+<span class="pub-venue">AAAI 2027</span>
+
+We revisit the learned mixing network in cooperative MARL and show it is not necessary: an LLM-driven loop writes, verifies and selects a training-free credit assignment function (TFCAF) that maps local Q-values and the global state to a joint Q-value.
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><img src='images/BiFE.jpg' alt='AAAI 2027 figure'></div>
+<div class='paper-box-text' markdown="1">
+
+BiFE: Search-Efficient Discovery of CPU-Only Branching Policies via LLM-based Bi-Fidelity Evolution
+
+Ce Zhang, <strong><u>Bin Zhang</u></strong><sup class="author-mark" title="Corresponding author">✉<span class="sr-only"> (Corresponding author)</span></sup>, Zhiwei Xu, Hao Chen, Xinyue Lu, Shanwei Fan, Yingxuan Teng, Guoliang Fan
+
+<span class="pub-venue">AAAI 2027</span>
+
+We discover CPU-only branching policies by evolving LLM-generated rules through crossover and mutation prompts, using a bi-fidelity loop in which cheap low-fidelity evaluation screens large rule populations before expensive high-fidelity evaluation of the survivors.
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><img src='images/CAPO.jpg' alt='AAAI 2027 figure'></div>
+<div class='paper-box-text' markdown="1">
+
+CAPO: Conflict-Aware Prior Optimization for Advantage-Level Reward Shaping
+
+Yafei Qiao, <strong><u>Bin Zhang</u></strong>, Dapeng Li, Keji He, Zhiwei Xu, Zhumin Chen
+
+<span class="pub-venue">AAAI 2027</span>
+
+We inject prior rewards at the advantage level instead of mixing them into the reward signal, and introduce a conflict-aware gate that reconciles external and prior advantages so that conflicting priors cannot reverse useful policy updates.
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><img src='images/TSR.jpg' alt='AAAI 2027 figure'></div>
+<div class='paper-box-text' markdown="1">
+
+From Trajectories to Skills: Temporal Skill Reuse for Efficient Exploration in Cooperative MARL
+
+Kangze He, Yuanjun Li, Zhihao Chen, Mingchao Zhang, Kun Hu, Dapeng Li, Lingming Zeng, <strong><u>Bin Zhang</u></strong>, Zhiwei Xu, Zhumin Chen
+
+<span class="pub-venue">AAAI 2027</span>
+
+We turn stored trajectories into a reusable skill library: candidate fragments are scored by an optimistic MMD-based value estimator and matched to the current state embedding, so the discovered temporal skills can be reused to make exploration in cooperative MARL far more efficient.
 
 </div>
 </div>
