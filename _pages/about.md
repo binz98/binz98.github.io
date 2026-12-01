@@ -107,20 +107,6 @@ Interested in research collaboration? Feel free to get in touch.
      Each card owns an image slot: put an <img> inside <div class='paper-box-image'></div>
      and that card becomes a two column layout. -->
 
-<div class='paper-box'><div class='paper-box-image'><img src='images/TPTU.jpg' alt='NIPS 2023 Workshop figure'></div>
-<div class='paper-box-text' markdown="1">
-
-[TPTU: Task Planning and Tool Usage of Large Language Model-Based AI Agents](https://arxiv.org/abs/2308.03427)
-
-Jingqing Ruan<sup class="author-mark" title="Equal contribution">*<span class="sr-only"> (Equal contribution)</span></sup>, Yihong Chen<sup class="author-mark" title="Equal contribution">*<span class="sr-only"> (Equal contribution)</span></sup>, <strong><u>Bin Zhang</u></strong><sup class="author-mark" title="Equal contribution">*<span class="sr-only"> (Equal contribution)</span></sup>, Zhiwei Xu, Tianpeng Bao, Guoqing Du, Shiwei Shi, Hangyu Mao, Ziyue Li, Xingyu Zeng, Rui Zhao
-
-<span class="pub-venue">NeurIPS 2023 Workshop</span> [**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=6Cqm0pYAAAAJ&citation_for_view=6Cqm0pYAAAAJ:qxL8FJ1GzNcC)
-
-We propose a structured framework tailored for LLM-based AI Agents and discuss the crucial capabilities necessary for tackling intricate problems.
-
-</div>
-</div>
-
 <div class='paper-box'><div class='paper-box-image'><img src='images/QLLM.jpg' alt='AAAI 2027 figure'></div>
 <div class='paper-box-text' markdown="1">
 
@@ -579,6 +565,20 @@ Zhiwei Xu, <strong><u>Bin Zhang</u></strong>, Dapeng Li, Guangchong Zhou, Zeren 
 <span class="pub-venue">NeurIPS 2023</span>
 
 We propose a dual self-awareness value decomposition framework that fully rejects the individual-global-max premise, pairing an ego policy for action selection with an alter-ego value function for credit assignment.
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><img src='images/TPTU.jpg' alt='NIPS 2023 Workshop figure'></div>
+<div class='paper-box-text' markdown="1">
+
+[TPTU: Task Planning and Tool Usage of Large Language Model-Based AI Agents](https://arxiv.org/abs/2308.03427)
+
+Jingqing Ruan<sup class="author-mark" title="Equal contribution">*<span class="sr-only"> (Equal contribution)</span></sup>, Yihong Chen<sup class="author-mark" title="Equal contribution">*<span class="sr-only"> (Equal contribution)</span></sup>, <strong><u>Bin Zhang</u></strong><sup class="author-mark" title="Equal contribution">*<span class="sr-only"> (Equal contribution)</span></sup>, Zhiwei Xu, Tianpeng Bao, Guoqing Du, Shiwei Shi, Hangyu Mao, Ziyue Li, Xingyu Zeng, Rui Zhao
+
+<span class="pub-venue">NeurIPS 2023 Workshop</span> [**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=6Cqm0pYAAAAJ&citation_for_view=6Cqm0pYAAAAJ:qxL8FJ1GzNcC)
+
+We propose a structured framework tailored for LLM-based AI Agents and discuss the crucial capabilities necessary for tackling intricate problems.
 
 </div>
 </div>
